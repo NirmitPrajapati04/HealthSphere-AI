@@ -1,4 +1,4 @@
 # CareerNavigator AI
 
 ## Project Description
-AI-powered health checkup developed during internship project. It help the user to identify their disease and help to find the solution and much more related to their health is available.
+Healthcare AI Assistant is an AI-powered healthcare guidance platform that provides health awareness, symptom information, wellness tips, preventive care guidance, nutrition recommendations, and instant support through an intelligent chatbot.
